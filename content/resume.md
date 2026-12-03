@@ -31,7 +31,7 @@ Hands-on design engineer (10+ years in Autodesk Inventor, CSWA/CSWP with perfect
 - Created the **Carbon 3D** parametric carbon-tube PC chassis: an AMD-sponsored build featured on AMD's social media, five generations since, including commissioned builds.
 
 ## Selected Projects
-- **UWRF Lunabotics (NASA)**: co-founded the team. Designed ODrive closed-loop hub-motor wheels, a gas-spring wheel deployment linkage, a 4 kW bucket-chain excavator and a printed planetary gearbox.
+- **UWRF Lunabotics (NASA)**: co-founded the team and did all of the CAD: direct-drive ODrive wheels, servo-released gas-strut wheel deployment, a VESC-driven 4 kW bucket-chain excavator and printed planetary gearboxes. ROS 2 control, Xavier NX vision.
 - **Electric longboards**: VESC boards with printed enclosures and a self-built 10S3P spot-welded pack (39 mph, 4.4 kW), plus a commissioned 12S4P build.
 - **FIRST Robotics team 2202**: end-effector mechanical lead. Designed a molded suction effector that was the only single-system solution among 300+ teams. **Engineering ingenuity award**, World Championship.
 
